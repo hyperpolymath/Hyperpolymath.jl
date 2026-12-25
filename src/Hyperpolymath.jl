@@ -71,4 +71,4 @@ export JuliaForChildren, KnotTheory, Skein, HackenbushGames, Cladistics
 export PostDisciplinary, JuliaPackageSpitter, ShellIntegration
 export LowLevel, SiliconCore, AcceleratorGate, QuantumCircuit, HardwareResilience, FirmwareAudit
 
-end # module Hyperpolymath
+end # module
