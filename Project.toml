@@ -31,9 +31,9 @@ ShellIntegration = "01a11d29-d88a-8008-a50a-9fff81f51eb4"
 SiliconCore = "01a11d29-d88c-832a-9ded-976af4b7dc75"
 Skein = "e8a1f3d0-7c42-4e9a-b5d1-3a7f8c2e1d0b"
 SMTLib = "01a11d29-d89a-86da-8e3a-553d114a3537"
-SoftwareSovereign = "cc72cefe-1ea1-4255-93cd-1af1078aa475"
+SoftwareSovereign = "578fbd4b-7ab3-84e1-a3f5-615f80086c50"
 TradeUnionism = "28827ff7-c05d-49d1-8ea0-4ff47f2d6875"
-ViableSystems = "a6c07668-559f-42e4-88f9-b00ef4c02498"
+ViableSystems = "326a1315-55ce-8d6b-8503-750a4f6c26cc"
 ZeroProb = "01a11d29-d894-81ed-be3f-5f3acc80d59a"
 
 [compat]
